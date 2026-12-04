@@ -1,12 +1,9 @@
 package com.pokemon_backend.infraestructura;
-
 import com.pokemon_backend.domain.Operation;
 import jakarta.annotation.PostConstruct;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Repository;
-
 import java.util.List;
-
 @Repository
 public class OperationRepository {
 
