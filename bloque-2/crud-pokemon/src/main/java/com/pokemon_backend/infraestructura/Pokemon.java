@@ -40,6 +40,9 @@ public class Pokemon {
     public String toString() {
         return " Pokemon: id =" + id + ", name =" + name + ", type =" + type + ", baseExperience =" + baseExperience + ", order =" + order + ", weight =" + weight + ".";
     }
+
+    public Pokemon() {
+    }
 }
 
 
