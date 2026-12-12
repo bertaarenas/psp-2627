@@ -4,6 +4,7 @@ public class Cajera implements Runnable {
     private Caja caja;
 
     public Cajera(Caja caja) {
+
         this.caja = caja;
     }
 
